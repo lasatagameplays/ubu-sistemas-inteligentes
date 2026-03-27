@@ -5,7 +5,6 @@ Repositorio con las prácticas de la asignatura **Sistemas Inteligentes** (3º C
 👤 **Autor:** Rubén Castañeda Matute ([@lasatagameplays](https://github.com/lasatagameplays))
 
 ## 📊 Información y Calificaciones
-## 📊 Información y Calificaciones
 * **Guía Docente:** [Descargar Guía Docente (PDF)](./GuiaDocente-SistemasInteligentes-Curso-2025-2026.pdf)
 * **Notas de la asignatura:** [Descargar Notas.xlsx](./Notas.xlsx) *(Nota Final: 7.8)*
 * **Criterios de evaluación:** [Presentación Prácticas (PDF)](./Practicas/PresentaciónPracticasOnline-VPedroLatorre-Curso-2025-2026-16Sept2025.pdf)
